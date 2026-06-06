@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+.venv/
+venv/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# UV
+uv.lock
+
+# Test outputs (keep structure, ignore generated files)
+*.docx
+!**/test_report.docx
+**/outputs/
+
+# Project-specific
+.agents/worktrees/
+城市树木保护专章/
+资料/
+

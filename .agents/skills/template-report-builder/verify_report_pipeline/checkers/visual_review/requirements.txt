@@ -1,0 +1,1 @@
+# External: LibreOffice (for docx->PNG) or Word COM (Windows only)

@@ -1,0 +1,17 @@
+{
+  "auto_fix_rules": [
+    {"issue_type": "占位符残留", "action": "re_render", "script": "skills/tree_protection/render_final_report/scripts/render_report.py", "args_template": "--json {project_info} --template {template} --tables {tables} --output {output}", "description": "重新运行 render_final_report 替换残留占位符"},
+    {"issue_type": "条件块残留", "action": "re_render", "script": "skills/tree_protection/render_final_report/scripts/render_report.py", "args_template": "--json {project_info} --template {template} --tables {tables} --output {output}", "description": "条件块未被渲染引擎处理，重新渲染"},
+    {"issue_type": "字体不匹配", "action": "fix_font_name", "property": "font.name", "value_from": "format_baseline.json", "description": "修正 run 级别的字体名称"},
+    {"issue_type": "字号不匹配", "action": "fix_font_size", "property": "font.size", "value_from": "format_baseline.json", "description": "修正 run 级别的字号"},
+    {"issue_type": "标题加粗不匹配", "action": "fix_font_bold", "property": "font.bold", "description": "修正标题 run 的加粗属性"},
+    {"issue_type": "行距不匹配", "action": "fix_line_spacing", "property": "paragraph_format.line_spacing", "value_from": "format_baseline.json", "description": "修正段落行距"},
+    {"issue_type": "页边距不匹配", "action": "fix_margin", "property": "section.margin", "value_from": "format_baseline.json", "description": "修正页边距"},
+    {"issue_type": "表格表头应加粗", "action": "fix_table_header_bold", "property": "table.header.font.bold", "description": "设定表头行 run 的 bold 属性为 True"},
+    {"issue_type": "必填字段为空", "action": "ask_user_or_default", "description": "如用户已提供则补填，否则标记为待补充"},
+    {"issue_type": "自定义校验失败", "action": "rerun_upstream", "description": "数据校验等式不成立，需回到上游数据处理步骤"},
+    {"issue_type": "内容缺失", "action": "ask_user", "description": "内容标记为 待补充/暂无/TBD，需用户提供或确认"},
+    {"issue_type": "段落可能截断", "action": "rerun_upstream", "description": "AI 生成段落疑似截断，需回到 generate_text_content 重新生成"},
+    {"issue_type": "术语不一致", "action": "ask_user", "description": "术语使用与规范不一致，需用户确认正确用法后替换"}
+  ]
+}
