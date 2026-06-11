@@ -29,3 +29,6 @@ uv.lock
 城市树木保护专章/
 资料/
 
+# Ignore external skills downloaded by npx skills
+.agents/skills/*
+!.agents/skills/template-report-builder/
