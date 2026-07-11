@@ -28,6 +28,9 @@ uv.lock
 .agents/worktrees/
 城市树木保护专章/
 资料/
+docs/
+memory/
+.pytest_cache/
 
 # Ignore external skills downloaded by npx skills
 .agents/skills/*
